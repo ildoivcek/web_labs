@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Bunny Village - View</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <b>Bunny Village</b>
+        <button onclick="window.location.href='index.html'">My Bunnies</button>
+        <button onclick="window.location.href='create.html'">Create Bunny</button>
+        <input type="text" id="searchInput" placeholder="Type something...">
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+    </nav>
+
+    <section id="view">
+        <div class="layout">
+            <div class="sidebar">
+                <h3>Manage bunnies</h3>
+                <label><input type="checkbox" id="sortToggle"> Sort by the most carrots</label>
+                <hr>
+                <p>Count total daily carrots:</p>
+                <button id="countBtn">Count</button>
+                <p>Total carrots: <b id="totalDisplay">?</b></p>
+            </div>
+            <div class="content" id="rabbits-grid"></div>
+        </div>
+    </section>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
