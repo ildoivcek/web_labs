@@ -1,0 +1,66 @@
+import React, { useState, useEffect } from 'react';
+import { useParams, useNavigate } from 'react-router-dom';
+import Header from './Header';
+import Footer from './Footer';
+import PrimaryButton from './PrimaryButton';
+import Loader from './Loader';
+import { getItemById } from '../api/itemsApi';
+import './Item.css';
+
+function Item() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+  const [item, setItem] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchItem = async () => {
+      setLoading(true);
+      try {
+        const data = await getItemById(id);
+        setItem(data);
+      } catch (error) {
+        console.error('Error fetching item:', error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchItem();
+  }, [id]);
+
+  return (
+    <div className="item-page-container">
+      <Header />
+      <main className="item-main">
+        <PrimaryButton variant="secondary" onClick={() => navigate('/catalog')}>
+          ← Back to Catalog
+        </PrimaryButton>
+
+        {loading ? (
+          <Loader />
+        ) : item ? (
+          <div className="item-detail-card">
+            <div className="item-large-emoji">{item.image}</div>
+            <div className="item-info">
+              <h2>{item.name}</h2>
+              <p className="item-category">Category: {item.type}</p>
+              <p className="item-desc">
+                High-quality {item.type.toLowerCase()} for your bunny from Bunny Village.
+              </p>
+              <p className="item-detail-price">${item.price.toFixed(2)}</p>
+              <PrimaryButton variant="primary" onClick={() => alert('Added to cart (Lab 10)')}>
+                Add to Cart
+              </PrimaryButton>
+            </div>
+          </div>
+        ) : (
+          <p style={{ marginTop: '20px' }}>Item not found.</p>
+        )}
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+export default Item;
