@@ -1,0 +1,72 @@
+/* ---------- шапка ---------- */
+
+.header {
+    display: flex;
+    align-items: center;
+    /* flex-wrap потрібен для мобільного меню: коли header__menu стане на всю ширину,
+       він сам перескочить на новий рядок під лого і гамбургером */
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 24px;
+}
+
+.header__logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #222222;
+}
+
+/* меню (nav + кнопка) — на десктопі це просто рядок, як і було раніше */
+.header__menu {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.header__nav {
+    flex-grow: 1;
+    margin-left: 44px;
+    margin-right: 97px;
+}
+
+.nav__list {
+    display: flex;
+    gap: 39px;
+    list-style: none;
+    font-size: 11.5px;
+}
+
+/* Login стоїть окремо біля лого, решта пунктів справа */
+.nav__item--login {
+    margin-right: auto;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*
+   ---------- гамбургер ----------
+   на десктопі його не видно (display: none), показуємо тільки в media.css
+   для малих екранів. Складається з трьох "паличок" — span-ів.
+*/
+.burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 16px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+
+.burger__line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #222222;
+    border-radius: 2px;
+}

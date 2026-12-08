@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 | Variant 10</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/cta-footer.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <!-- media.css підключаю останнім, щоб його правила перекривали основні на малих екранах -->
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <div class="wrapper">
+
+        <!-- шапка сайту -->
+        <header class="header">
+            <div class="header__logo">Relationz</div>
+
+            <!-- кнопка-гамбургер, видно тільки на малих екранах  -->
+            <button class="burger" id="burgerBtn" type="button" aria-label="Відкрити меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <!-- меню і кнопка загорнуті разом, щоб на мобільному ховати/показувати їх одним блоком -->
+            <div class="header__menu" id="headerMenu">
+                <nav class="header__nav nav">
+                    <ul class="nav__list">
+                        <li class="nav__item nav__item--login"><a href="#" class="nav__link">Login</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Services</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Enterprise</a></li>
+                        <li class="nav__item"><a href="#" class="nav__link">Pricing</a></li>
+                    </ul>
+                </nav>
+                <button class="button button--outline">Try it for free</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- головний екран -->
+            <section class="hero">
+                <div class="hero__content">
+                    <h1 class="hero__title">Take your relationships to the next level</h1>
+                    <p class="hero__text">The multichannel sales engagement platform which automates personal email outreach, calls, and tasks, while Sales can focus on what really matters - closing deals.</p>
+                    <form class="form" action="#">
+                        <input type="email" class="form__input" placeholder="Email id" required>
+                        <button type="submit" class="form__button">Try it for free</button>
+                    </form>
+                </div>
+
+                <div class="hero__image">
+                    <img src="images/circle1.svg" alt="" class="hero__ring hero__ring--small">
+                    <img src="images/circle2.svg" alt="" class="hero__ring hero__ring--big">
+                    <img src="images/Image-4.png" alt="Relationz app" class="hero__phone">
+                </div>
+            </section>
+
+            <!-- блок з нагадуваннями -->
+            <section class="feature">
+                <div class="feature__left reminders">
+                    <article class="reminder">
+                        <img src="images/Image-3.png" alt="Surbhi" class="reminder__avatar">
+                        <p class="reminder__text">You have a meeting with <strong class="reminder__name">Surbhi</strong> to help her with her portfolio. She got a new pet (Dog named Tiger).</p>
+                    </article>
+                    <article class="reminder">
+                        <img src="images/Image-2.png" alt="Ripal" class="reminder__avatar">
+                        <p class="reminder__text"><strong class="reminder__name">Ripal</strong> has recently been to Thailand and she wants to discuss about new Job opportunity.</p>
+                    </article>
+                    <article class="reminder">
+                        <img src="images/Image-1.png" alt="Prashasti" class="reminder__avatar">
+                        <p class="reminder__text"><strong class="reminder__name">Prashasti</strong> hasn’t responded to your Email from 22 Jan, 2020 <strong class="reminder__name">Want to check up on her?</strong> <a href="#" class="reminder__link">Follow up</a></p>
+                    </article>
+                </div>
+                <div class="feature__right">
+                    <h2 class="feature__title">Get reminders to follow up</h2>
+                    <p class="feature__text">We remind you of everything important and track everything that’s important to your important ones so you always stay connected. We only tell you the details when you need them the most.</p>
+                    <ul class="checklist">
+                        <li class="checklist__item checklist__item--left"><span class="checklist__mark">✓</span>Birthdays</li>
+                        <li class="checklist__item"><span class="checklist__mark">✓</span>Business Meetings</li>
+                        <li class="checklist__item checklist__item--left"><span class="checklist__mark">✓</span>Friends &amp; Family</li>
+                        <li class="checklist__item"><span class="checklist__mark">✓</span>Surroundings</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- блок синхронізації -->
+            <section class="feature feature--sync">
+                <div class="feature__left">
+                    <div class="feature__icon">
+                        <img src="images/Group_2.svg" alt="">
+                    </div>
+                    <h2 class="feature__title">Our sync remembers everything</h2>
+                    <p class="feature__text feature__text--wide">We build a huge databasse of all your contacts<br>with all the possible details they share with you<br>and you can access it anywhere, anytime. It’s works<br>so well that you will love it like we do.</p>
+                    <ul class="checklist checklist--wide">
+                        <li class="checklist__item checklist__item--left"><span class="checklist__mark">✓</span>Available on devices</li>
+                        <li class="checklist__item"><span class="checklist__mark">✓</span>Can be accesed via phonebook</li>
+                        <li class="checklist__item checklist__item--left"><span class="checklist__mark">✓</span>Seatch details</li>
+                        <li class="checklist__item"><span class="checklist__mark">✓</span>24X7 Support</li>
+                    </ul>
+                </div>
+                <div class="feature__right">
+                    <article class="profile">
+                        <div class="profile__header">
+                            <img src="images/Image.png" alt="Archana Deshmukh" class="profile__avatar">
+                            <div>
+                                <h3 class="profile__name">Archana Deshmukh</h3>
+                                <p class="profile__role">Product Design Consultant</p>
+                            </div>
+                        </div>
+                        <ul class="profile__list">
+                            <li class="profile__item"><img src="images/icon-cake.svg" alt="" class="profile__icon">17 April, 1994</li>
+                            <li class="profile__item"><img src="images/icon-briefcase.svg" alt="" class="profile__icon">Product Design Consultant</li>
+                            <li class="profile__item"><img src="images/icon-check.svg" alt="" class="profile__icon">Went to Amsterdam with parents to visit her brother.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- блок тривожності та зв'язку -->
+            <section class="feature feature--bottom">
+                <div class="feature__left">
+                    <article class="note">
+                        <div class="note__header">
+                            <div>
+                                <h3 class="note__title">Send content around anxiety</h3>
+                                <p class="note__subtitle">3 people on the list</p>
+                            </div>
+                            <span class="note__dots">...</span>
+                        </div>
+                        <p class="note__text">We all worry and get upset from time to time. It’s a normal part of life, right? But what happens when that anxiety or anger takes over, and you can’t calm down? Being able to calm yourself in the mome...</p>
+                    </article>
+                </div>
+                <div class="feature__right">
+                    <div class="feature__icon">
+                        <img src="images/Group.svg" alt="">
+                    </div>
+                    <h2 class="feature__title">Stay connected in a few clicks</h2>
+                    <p class="feature__text">The multichannel sales engagement platform which automates personal email outreach, calls, and tasks, while Sales can focus on what really matters - closing</p>
+                </div>
+            </section>
+
+            <!-- фінальний заклик до дії -->
+            <section class="cta">
+                <div class="cta__content">
+                    <h2 class="cta__title">Form better relationships with everyone</h2>
+                    <p class="cta__text">Start your free 14 days trial.</p>
+                </div>
+                <button class="button button--green">Try it for free</button>
+            </section>
+        </main>
+
+        <!-- підвал -->
+        <footer class="footer">
+            <div class="footer__logo">Relationz</div>
+            <p class="footer__text">Copyright © 2010 - 2019 Relationz Ltd. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- скрипт лише вмикає/вимикає меню на телефоні, більше нічого не робить -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+<form>
+
+    <input type="radio" name="season" value="winter" > Зима
+    <input type="radio" name="season" value="autumn" > Осінь
+
+</form>

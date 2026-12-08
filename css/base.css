@@ -1,0 +1,62 @@
+/* лаба 2: шрифт лежить в тій самій папці gilroy поруч з index.html, тому шлях тепер "../" */
+@import url("../gilroy/stylesheet.css");
+
+/* ---------- загальне ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 15px;
+    font-family: 'Gilroy', sans-serif;
+    font-weight: 400;
+    color: #73738D;
+}
+
+/*
+   сторінка по центру, максимум 998px, як у першій лабі.
+   раніше було "width: 998px" (жорстко), тепер "max-width" + "width: 100%":
+   на широких екранах (4К і т.д.) контент зупиняється на 998px і стоїть по центру,
+   а на вузьких — стискається під розмір екрану. padding на малих екранах додаю в media.css
+*/
+.wrapper {
+    max-width: 998px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* ---------- кнопки ---------- */
+
+.button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: transparent;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 34px;
+}
+
+/* кнопка в шапці з синьою рамкою */
+.button--outline {
+    border: 1px solid #1943EF;
+    color: #1943EF;
+    padding: 9px 27px;
+}
+
+/* зелена кнопка внизу */
+.button--green {
+    background-color: #26C296;
+    color: #FFFFFF;
+    padding: 0;
+    width: 156px;
+    height: 32px;
+    border-radius: 34px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}

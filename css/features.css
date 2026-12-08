@@ -1,0 +1,228 @@
+/* ---------- feature: ряд з двох колонок ---------- */
+
+.feature {
+    display: flex;
+    width: 854px;
+    padding-left: 43px;
+    margin-top: 95px;
+}
+
+/* у цих двох рядах колонки притиснуті до низу */
+.feature--sync {
+    align-items: flex-end;
+}
+
+.feature--bottom {
+    align-items: flex-end;
+    margin-top: 121px;
+}
+
+.feature__left {
+    width: 387px;
+    margin-right: 44px;
+}
+
+.feature__right {
+    width: 380px;
+}
+
+/* зелене коло з іконкою всередині */
+.feature__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+    background-color: #E4F7F2;
+}
+
+.feature__title {
+    font-size: 25.5px;
+    line-height: 32px;
+    font-weight: 700;
+    color: #222222;
+}
+
+.feature__text {
+    max-width: 352px;
+    margin-top: 16px;
+    line-height: 23px;
+    font-weight: 400;
+}
+
+/* для абзацу де я сама ставила <br> */
+.feature__text--wide {
+    max-width: 400px;
+}
+
+/* ---------- список з галочками ---------- */
+
+.checklist {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 20px;
+    width: 280px;
+    margin-top: 19px;
+    list-style: none;
+    font-size: 11.5px;
+    line-height: 14px;
+    font-weight: 400;
+}
+
+.checklist--wide {
+    width: 360px;
+}
+
+/* перший стовпчик має фіксовану ширину, щоб другий стояв рівно */
+.checklist__item--left {
+    width: 124px;
+}
+
+.checklist--wide .checklist__item--left {
+    width: 146px;
+}
+
+.checklist__mark {
+    margin-right: 6px;
+    color: #26C296;
+}
+
+/* ---------- картки нагадувань ---------- */
+
+.reminders {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-weight: 400;
+}
+
+.reminder {
+    display: flex;
+    align-items: center;
+    padding: 17px 12px 17px 17px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 31px rgba(54, 54, 90, 0.08);
+    font-size: 11.5px;
+    line-height: 17px;
+    color: #4E4E4E;
+}
+
+.reminder__avatar {
+    width: 34px;
+    height: 34px;
+    margin-right: 9px;
+    flex-shrink: 0;
+}
+
+/* ширина тексту підібрана щоб рядки переносились як у макеті (на десктопі) */
+.reminder__text {
+    width: 314px;
+}
+
+.reminder__name {
+    font-weight: 600;
+    color: #222222;
+}
+
+.reminder__link {
+    text-decoration: none;
+    color: #26C296;
+}
+
+/* ---------- картка Archana ---------- */
+
+.profile {
+    width: 360px;
+    margin-bottom: -8px;
+    padding: 24px 17px 36px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 31px rgba(54, 54, 90, 0.08);
+}
+
+.profile__header {
+    display: flex;
+    align-items: center;
+}
+
+.profile__avatar {
+    width: 42px;
+    height: 42px;
+    margin-right: 9px;
+}
+
+.profile__name {
+    font-size: 17px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.profile__role {
+    font-size: 11.5px;
+    line-height: 14px;
+    font-weight: 400;
+    color: #4E4E4E;
+}
+
+.profile__list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 17px;
+    margin-top: 35px;
+    list-style: none;
+    font-size: 11.5px;
+    line-height: 14px;
+    font-weight: 400;
+    color: #4E4E4E;
+}
+
+.profile__item {
+    display: flex;
+    align-items: center;
+}
+
+.profile__icon {
+    width: 13px;
+    margin-right: 8px;
+}
+
+/* ---------- картка "Send content around anxiety" ---------- */
+
+.note {
+    padding: 22px 17px 30px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 31px rgba(54, 54, 90, 0.08);
+}
+
+.note__header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.note__title {
+    font-size: 17px;
+    line-height: 20px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.note__subtitle {
+    font-size: 11.5px;
+    line-height: 14px;
+    color: #4E4E4E;
+}
+
+.note__dots {
+    font-size: 14px;
+}
+
+.note__text {
+    width: 313px;
+    margin-top: 21px;
+    font-size: 10px;
+    line-height: 18px;
+    font-weight: 400;
+    color: #8F8FA4;
+}

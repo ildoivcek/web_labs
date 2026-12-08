@@ -1,0 +1,47 @@
+/* ---------- блок із закликом (cta) ---------- */
+
+.cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 97px;
+    margin-top: 79px;
+    padding: 0 23px;
+    border-radius: 14px;
+    box-shadow: 0px 4px 31px rgba(54, 54, 90, 0.08);
+}
+
+.cta__title {
+    font-size: 25.5px;
+    line-height: 26px;
+    font-weight: 700;
+    color: #222222;
+}
+
+.cta__text {
+    font-size: 11.5px;
+    line-height: 14px;
+    font-weight: 400;
+}
+
+/* ---------- підвал ---------- */
+
+.footer {
+    margin-top: 37px;
+    padding-bottom: 55px;
+    text-align: center;
+}
+
+.footer__logo {
+    font-size: 17px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #222222;
+}
+
+.footer__text {
+    margin-top: 17px;
+    font-size: 11.5px;
+    line-height: 13px;
+    font-weight: 400;
+}

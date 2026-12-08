@@ -1,0 +1,236 @@
+/*
+   ---------- адаптивність ----------
+   média-запити підключені останнім файлом в index.html,
+   тому їх правила перекривають основні стилі саме на потрібній ширині екрану.
+
+   базові стилі (у всіх інших файлах) розраховані на десктоп.
+   тут лише те, що треба ПОМІНЯТИ для планшета і телефона.
+
+   великі екрани (4К і т.д.) окремого запиту не потребують:
+   .wrapper має max-width: 998px, тому просто зупиняється і стоїть по центру.
+*/
+
+/* ===== планшет і менше (тут же показуємо гамбургер) ===== */
+@media (max-width: 900px) {
+
+    .wrapper {
+        padding: 0 24px;
+    }
+
+    /* ---- шапка: ховаємо звичайне меню, показуємо гамбургер ---- */
+    .burger {
+        display: flex;
+    }
+
+    .header__menu {
+        /* за замовчуванням меню сховане (висота 0), кнопка відкриває його через клас header__menu--open */
+        max-height: 0;
+        overflow: hidden;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        order: 3;
+    }
+
+    .header__menu--open {
+        max-height: 400px;
+    }
+
+    .header__nav {
+        margin: 16px 0 0;
+        flex-grow: 0;
+        width: 100%;
+    }
+
+    .nav__list {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .nav__item--login {
+        margin-right: 0;
+    }
+
+    .header__menu .button--outline {
+        margin: 16px 0 20px;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* ---- головний екран: телефон під текстом, а не збоку ---- */
+    .hero {
+        flex-direction: column;
+        padding-top: 32px;
+    }
+
+    .hero__content {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .hero__title {
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+    .hero__text {
+        width: 100%;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 435px;
+    }
+
+    .hero__image {
+        margin: 40px auto 0;
+    }
+
+    /* ---- feature-блоки: дві колонки стають одна під одною ---- */
+    .feature {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-left: 0;
+        margin-top: 60px;
+    }
+
+    .feature--sync,
+    .feature--bottom {
+        align-items: stretch;
+    }
+
+    .feature__left {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .feature__right {
+        width: 100%;
+    }
+
+    .checklist,
+    .checklist--wide {
+        width: 100%;
+    }
+
+    .reminder__text {
+        width: auto;
+        flex-grow: 1;
+    }
+
+    .profile {
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .note__text {
+        width: auto;
+    }
+
+    /* ---- cta: кнопка під заголовком ---- */
+    .cta {
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+        padding: 28px 24px;
+        text-align: center;
+        margin-top: 60px;
+    }
+}
+
+/* ===== телефон (включно з iPhone 5s, 320px) ===== */
+@media (max-width: 480px) {
+
+    .wrapper {
+        padding: 0 16px;
+    }
+
+    .header {
+        padding-top: 16px;
+    }
+
+    .hero__title {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .hero__text {
+        font-size: 14px;
+    }
+
+    /* декоративні кола на дуже вузькому екрані тільки заважають, тому ховаю їх */
+    .hero__ring {
+        display: none;
+    }
+
+    .hero__phone {
+        width: 100%;
+        max-width: 220px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .hero__image {
+        margin-top: 32px;
+    }
+
+    /* форма: інпут і кнопка одне під одним */
+    .form {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 6px;
+    }
+
+    .form__input {
+        padding: 10px 12px;
+    }
+
+    .form__button {
+        border-radius: 16px;
+        padding: 12px 0;
+        text-align: center;
+    }
+
+    .feature__title {
+        font-size: 21px;
+        line-height: 27px;
+    }
+
+    .feature__text,
+    .feature__text--wide {
+        max-width: 100%;
+    }
+
+    /* галочки в один стовпчик, бо два не влазять на 320px */
+    .checklist,
+    .checklist--wide {
+        flex-direction: column;
+        row-gap: 12px;
+    }
+
+    .checklist__item--left,
+    .checklist--wide .checklist__item--left {
+        width: auto;
+    }
+
+    .reminder {
+        padding: 14px 10px;
+    }
+
+    .reminder__avatar {
+        width: 28px;
+        height: 28px;
+    }
+
+    .profile,
+    .note {
+        padding: 18px 14px 24px;
+    }
+
+    .cta__title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+}
