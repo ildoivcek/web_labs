@@ -1,0 +1,8 @@
+.item-page-container { display: flex; flex-direction: column; min-height: 100vh; }
+.item-main { flex: 1; max-width: 900px; width: 100%; margin: 0 auto; padding: 40px 20px; }
+.item-detail-card { display: flex; gap: 40px; background: white; border: 1px solid #ffd1dc; border-radius: 12px; padding: 40px; margin-top: 25px; box-shadow: 0 4px 15px rgba(255,182,193,0.2); align-items: center; }
+.item-large-emoji { font-size: 7rem; background: #fff5f8; padding: 20px; border-radius: 12px; }
+.item-info h2 { font-size: 2rem; color: #333; margin-bottom: 15px; }
+.item-category { color: #666; margin-bottom: 15px; }
+.item-desc { color: #444; line-height: 1.6; margin-bottom: 20px; }
+.item-detail-price { font-size: 1.8rem; font-weight: bold; color: #ff69b4; margin-bottom: 25px; }
