@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Bunny Village - View</title>
+    <!-- Підключаємо всі CSS файли -->
+    <link rel="stylesheet" href="css/vars.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <nav>
+        <b>Bunny Village</b>
+        <button onclick="window.location.href='index.html'">My Bunnies</button>
+        <button onclick="window.location.href='create.html'">Create Bunny</button>
+        <input type="text" id="searchInput" placeholder="Type something...">
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+    </nav>
+
+    <section id="view">
+        <div class="layout">
+            <div class="sidebar">
+                <h3>Manage bunnies</h3>
+                <label><input type="checkbox" id="sortToggle"> Sort by the most carrots</label>
+                <hr>
+                <p>Count total daily carrots:</p>
+                <button id="countBtn">Count</button>
+                <p>Total carrots: <b id="totalDisplay">?</b></p>
+            </div>
+            <div class="content" id="rabbits-grid"></div>
+        </div>
+    </section>
+
+    <!-- Підключаємо скрипт тільки для цієї сторінки -->
+    <script src="js/index.js"></script>
+</body>
+</html>
