@@ -1,0 +1,14 @@
+.custom-select-wrapper {
+  display: inline-block;
+  margin: 5px;
+}
+.custom-select {
+  padding: 10px 15px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  outline: none;
+}
